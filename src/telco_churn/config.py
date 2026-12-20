@@ -31,3 +31,12 @@ NUMERICAL_COLUMNS = (
 # Train-test split
 TEST_SIZE = 0.2
 RANDOM_STATE = 42
+
+# Model Evaluation
+CV_FOLDS = 5
+SCORING_METRICS = (
+    'accuracy',
+    'precision',
+    'recall',
+    'f1',
+)
