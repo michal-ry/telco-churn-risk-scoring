@@ -16,6 +16,8 @@ List of models that I decided to train:
 
 ### Dummy Classifier
 
+[Modeling notebook](../notebooks/modeling/00_dummy_classifier.ipynb)
+
 | Metric | Default settings |
 | --- | ---: |
 | Accuracy | 0.2654 |
@@ -28,6 +30,8 @@ This model is configured to classify all customers as churners. This gives us a 
 DummyClassifier metrics gave us a baseline for comparison with other models.
 
 ### Decision Tree Classifier
+
+[Modeling notebook](../notebooks/modeling/01_decision_tree.ipynb)
 
 | Metric | Default settings | Selected configuration (`max_depth=2`) |
 | --- | ---: | ---: |
