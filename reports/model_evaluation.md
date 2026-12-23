@@ -16,13 +16,14 @@ List of models that I decided to train:
 
 ### Dummy Classifier
 
-#### Metrics:
-- `accuracy`: 0.2654
-- `precision`: 0.2654
-- `recall`: 1.0000
-- `F1`: 0.4194
+| Metric | Default settings |
+| --- | ---: |
+| Accuracy | 0.2654 |
+| Precision | 0.2654 |
+| Recall | 1.0000 |
+| F1 | 0.4194 |
 
-This model is configured to classify all customers as churners. This gives us a `recall` equal to `1.0000` as our model catches every customer who churned. This looks ideal but when we look at other metrics: `precision` of `0.2654` and `F1` of `0.4194` we see that focusing fully on recall is not a good idea. When using this model, retention offers may reach many customers who do not need them, potentially increasing contact costs and the cost of discounts.
+This model is configured to classify all customers as churners. This gives us a recall equal to 1.0000 as our model catches every customer who churned. This looks ideal but when we look at other metrics: precision of 0.2654 and F1 of 0.4194 we see that focusing fully on recall is not a good idea. When using this model, retention offers may reach many customers who do not need them, potentially increasing contact costs and the cost of discounts.
 
 DummyClassifier metrics gave us a baseline for comparison with other models.
 
